@@ -15986,7 +15986,7 @@
 15986	绅士	紳士	shēnshì	a gentleman	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '紳士'; Guoyu '紳士')	15986
 15987	呻	\N	shēn	to moan; to groan	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	shen1.mp3	(CC-CEDICT '呻'; Unihan '呻')	15987
 15988	呻吟	\N	shēnyín	to moan; to groan	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '呻吟' 2)	15988
-15989	侈	\N	chǐ	luxurious; extravagant; wasteful	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '侈')	15989
+15989	侈	\N	chǐ	wasteful	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 浪费 (CC-CEDICT '侈'; Guoyu '侈' adj 1; Kroll 2015 '侈' 1, p. 51; Mathews 1931 '侈', p. 144; Unihan '侈')	15989
 15990	奢侈	\N	shēchǐ	luxurious; extravagant	adjective	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '奢侈'; Guoyu '奢侈')	15990
 15991	捎	\N	shāo	to take; to bring	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	shao1.mp3	(CC-CEDICT '捎'; Guoyu '捎' v 1; Unihan '捎')	15991
 15992	梢	\N	shāo	tip	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	shao1.mp3	The pointed tip of something long like a branch (CC-CEDICT '梢'; Guoyu '梢' n 1; Kroll 2015 '梢' 1, p. 402; Unihan '梢')	15992
@@ -69618,7 +69618,7 @@
 69618	变作	變作	biànzuò	to change into; to turn into; to become	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '變作')	69618
 69619	宫阙	宮闕	gōngquè	palace	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '宮闕')	69619
 69620	劳神	勞神	láoshén	to be a tax on (one's mind); to bother; to trouble; to be concerned	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '勞神')	69620
-69621	二分	\N	èr fēn	second part	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '二分')	69621
+69621	二分	\N	èr fēn	second part	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '二分'; Guoyu '二分' 2)	69621
 69622	仕宦	\N	shìhuàn	to serve as an official	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '仕宦')	69622
 69623	留守	\N	liúshǒu	to stay behind to take care of things	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '留守')	69623
 69624	乞贷	乞貸	qǐdài	to beg for a loan	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '乞貸')	69624
@@ -72505,7 +72505,7 @@
 72505	汨罗	汨羅	mìluó	Miluo river	proper noun	水名	River	地方	Places	中国	China	\N	\N	Located in Hunan, famous for Dragon Boat festival (CC-CEDICT '汨羅')	69588
 72506	唐棣	\N	tángdì	shadbush; shadberry	noun	\N	\N	现代汉语	Modern Chinese	植物学	Botany	\N	\N	Genus: Amelanchier (CC-CEDICT '唐棣')	69589
 72507	亵服	褻服	xièfú	women's underwear; lingerie	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '褻服')	69600
-72508	二分	\N	èr fēn	equinox	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '二分')	69621
+72508	二分	\N	èr fēn	equinox	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '二分'; Guoyu '二分' 1)	69621
 72509	令狐	\N	lìnghú	Linghu	proper noun	姓氏	Surname	现代汉语	Modern Chinese	名字	Names	\N	\N	Two-character surname (CC-CEDICT '令狐')	69630
 72510	朔月	\N	shuòyuè	first day of the lunar month	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '朔月')	69632
 72511	腰斩	腰斬	yāozhǎn	to reduce something by a dramatic margin; to terminate; to cut short	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '腰斬')	69635
@@ -116584,7 +116584,7 @@
 116584	不灵	不靈	bùlíng	not work; be ineffective	adjective	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '不靈')	116584
 116585	不韪	不韙	bùwěi	fault; error	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '不韙')	116585
 116586	不愿	不願	bùyuàn	unwilling; unwillingness	adjective	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '不願')	116586
-116587	不齿	不齒	bùchǐ	to despise; to hold in contempt	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '不齒')	116587
+116587	不齿	不齒	bùchǐ	other; another	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '不齒', p. 144)	116587
 116588	且不说	且不說	qiě bù shuō	not to mention; leaving aside	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '且不說')	116588
 116589	且说	且說	qiě shuō	thus speaking	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	To open a new passage of text or dialog (CC-CEDICT '且說'; Guoyu '且說'; Mathews 1931 '且說', p. 109)	116589
 116590	世代交替	\N	shì dài jiāo tì	alternation of generations	set phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '世代交替')	116590
@@ -158002,7 +158002,7 @@
 158002	来龙去脉	來龍去脈	lái lóng qù mài	the rise and fall of the terrain; the whole sequence of events; causes and effects	set phrase	\N	\N	成语	Idiom	\N	\N	\N	\N	(CC-CEDICT '來龍去脈')	158002
 158003	例题	例題	lìtí	problem or question solved for illustrative purposes in the classroom; practice question (used in preparation for an exam)	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '例題')	158003
 158004	侍弄	\N	shìnòng	to look after; to tend (one's crops, garden, livestock, pets etc); to repair	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '侍弄')	158004
-158005	供石	\N	gōngshí	scholar's rock (one of the naturally-eroded, fantastically-shaped rocks put on display indoors or in gardens in China)	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '供石')	158005
+158005	供石	\N	gōngshí	scholar's rock	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	One of the naturally-eroded, fantastically-shaped rocks put on display indoors or in gardens in China (CC-CEDICT '供石'; Wikipedia '供石')	158005
 158006	依然如故	\N	yīrán rúgù	back to where we were; absolutely no improvement; Things haven't changed at all.	set phrase	\N	\N	成语	Idiom	\N	\N	\N	\N	(CC-CEDICT '依然如故')	158006
 158007	依然故我	\N	yīrán gùwǒ	to be one's old self; to be unchanged; to be stuck in one's ways	set phrase	\N	\N	成语	Idiom	\N	\N	\N	\N	Derogatory (CC-CEDICT '依然故我')	158007
 158008	依葫芦画瓢	依葫蘆畫瓢	yī húlu huà piáo	to draw a dipper with a gourd as one's model; to follow the existing pattern without modification	phrase	\N	\N	谚语	Proverb	\N	\N	\N	\N	(CC-CEDICT '依葫蘆畫瓢')	158008
@@ -169676,3 +169676,15 @@
 169676	齿列	齒列	chǐ liè	in order of seniority	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '齒列', p. 143)	169674
 169677	茶色蛙口鹰	茶色蛙口鷹	chásè wā kǒu yīng	tawny frogmouth	noun	鸟	Bird	现代汉语	Modern Chinese	\N	\N	\N	\N	See 茶色蟆口鸱 (Wikipedia '茶色蟆口鸱')	169677
 169678	齿长	齒長	chǐ zhǎng	senior; elder	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '齒長', p. 143)	169678
+169679	二分	\N	èr fēn	two parts	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Guoyu '二分' 2)	69621
+169680	齿类	齒類	chǐ lèi	to classify	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '齒類', p. 143)	169680
+169681	太湖石	\N	tàihú shí	Taihu stone	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	Used in rock gardens (Wikipedia '太湖石')	169681
+169682	不以人齿	不以人齒	bù yǐ rén chǐ	a superhuman	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '不以人齒', p. 143)	169682
+169683	窟窿石	\N	kū lóng shí	a decorative stone	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	See 太湖石 (Wikipedia '太湖石')	169683
+169684	不齿	不齒	bùchǐ	to be ashamed to be associated with; to hold in contempt	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '不齒'; Guoyu '不齒' 1)	116587
+169685	不齿	不齒	bùchǐ	not fit; not suitable	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Guoyu '不齒' 2)	116587
+169686	假山石	\N	jià shān shí	a decorative stone	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	See 太湖石 (Wikipedia '太湖石')	169686
+169687	侈	\N	chǐ	superfluous	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Kroll 2015 '侈' 1a, p. 51)	15989
+169688	侈	\N	chǐ	exaggerated	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '侈'; Guoyu '侈' adj 2; Kroll 2015 '侈' 2, p. 51; Mathews 1931 '侈', p. 144)	15989
+169689	侈	\N	chǐ	big	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 大 (Guoyu '侈' adj 3)	15989
+169690	侈	\N	chǐ	luxurious; extravagant	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 放肆 (CC-CEDICT '侈'; Guoyu '侈' adj 4; Kroll 2015 '侈' 1, p. 51; Mathews 1931 '侈', p. 144; Unihan '侈')	15989
