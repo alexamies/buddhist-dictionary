@@ -8040,7 +8040,7 @@
 8040	创造力	創造力	chuàngzàolì	ingenuity; creativity	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	chuang4zao4li4.mp3	(CC-CEDICT '創造力'; Guoyu '創造力')	8040
 8041	理解	\N	lǐjiě	to comprehend; to understand	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	li3jie3.mp3	In the sense of 了解 (CC-CEDICT '理解'; Guoyu '理解' 1)	8041
 8042	理解	\N	lǐjiě	understanding; comprehension	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	li3jie3.mp3	(CC-CEDICT '理解'; Guoyu '理解' 2)	8041
-8043	鉴	鑒	jiàn	mirror; looking glass	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	jian4.mp3	Variant of 鑑 (Unihan '鑒'; XHZD '鉴' 1, p. 333)	8043
+8043	鉴	鑒	jiàn	a mirror; a looking glass	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	jian4.mp3	Variant of 鑑 (CC-CEDICT '鑒'; Guoyu '鑒' n 1; Kroll 2015 '鑒', p. 200; Unihan '鑒'; XHZD '鉴' 1, p. 333)	8043
 8044	鉴	鑒	jiàn	to reflect	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	jian4.mp3	(Unihan '鑒'; XHZD '鉴' 2, p. 333)	8043
 8045	借鉴	借鑒	jièjiàn	to use other people's experience; to borrow from a source; to use as reference	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	jie4jian4.mp3	(CC-CEDICT '借鑒')	8045
 8046	求同存异	求同存異	qiú tóng cún yì	to seek common ground while holding back differences	set phrase	\N	\N	成语	Idiom	\N	\N	\N	qiu2tong2cun2yi4.mp3	(CC-CEDICT '求同存異'; CCI '求同存异', pp. 62-63; Guoyu '求同存異')	8046
@@ -15987,7 +15987,7 @@
 15987	呻	\N	shēn	to moan; to groan	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	shen1.mp3	(CC-CEDICT '呻'; Unihan '呻')	15987
 15988	呻吟	\N	shēnyín	to moan; to groan	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '呻吟' 2)	15988
 15989	侈	\N	chǐ	wasteful	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 浪费 (CC-CEDICT '侈'; Guoyu '侈' adj 1; Kroll 2015 '侈' 1, p. 51; Mathews 1931 '侈', p. 144; Unihan '侈')	15989
-15990	奢侈	\N	shēchǐ	luxurious; extravagant	adjective	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '奢侈'; Guoyu '奢侈')	15990
+15990	奢侈	\N	shēchǐ	luxurious; extravagant	adjective	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '奢侈'; Guoyu '奢侈'; Mathews 1931 '奢侈', p. 144)	15990
 15991	捎	\N	shāo	to take; to bring	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	shao1.mp3	(CC-CEDICT '捎'; Guoyu '捎' v 1; Unihan '捎')	15991
 15992	梢	\N	shāo	tip	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	shao1.mp3	The pointed tip of something long like a branch (CC-CEDICT '梢'; Guoyu '梢' n 1; Kroll 2015 '梢' 1, p. 402; Unihan '梢')	15992
 15993	审判	審判	shěnpàn	to try (a case)	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '審判'; Guoyu '審判')	15993
@@ -32214,8 +32214,8 @@
 32214	常人	\N	chángrén	an ordinary person	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 一般人 (CC-CEDICT '常人'; Guoyu '常人' 1; Mathews 1931 '常人', p. 25)	32214
 32215	顷者	頃者	qǐngzhě	just now; a short while ago	adverb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '頃者'; Guoyu '頃者' 1)	32215
 32216	裁	\N	cái	to compose; to write	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 写作 (Guoyu '裁' v 8;)	11636
-32217	啻	\N	chì	only; merely	adverb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '啻'; XHZD '啻' 1, p. 91)	32217
-32218	不啻	\N	bùchì	just as; no less than; like; as good as; tantamount to	adverb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	\N	32218
+32217	啻	\N	chì	only; merely	adverb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '啻'; Guoyu '啻' adv; Kroll 2015 '啻', p. 52; Mathews 1931 '啻', p. 144; Unihan '啻'; XHZD '啻' 1, p. 91)	32217
+32218	不啻	\N	bù chì	not only	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '不啻' 1; Mathews 1931 '不啻', p. 144)	32218
 32219	彰明较著	彰明較著	zhāng míng jiào zhù	obvious; clear for all to see	set phrase	\N	\N	成语	Idiom	\N	\N	\N	\N	(CC-CEDICT '彰明較著'; Guoyu '彰明較著')	32219
 32220	例言	\N	lìyán	introductory remarks	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	\N	32220
 32221	遗著	遺著	yízhù	posthumous publication	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	\N	32221
@@ -42613,7 +42613,7 @@
 42613	半翅目	\N	bànchìmù	Hemiptera	proper noun	目	Order	现代汉语	Modern Chinese	\N	\N	\N	\N	An order 目 of insects that includes cicadas 蝉 and aphids	42613
 42614	节肢动物门	節肢動物門	Jiézhīdòngwùmén	Arthropoda	proper noun	门	Phylum	现代汉语	Modern Chinese	\N	\N	\N	\N	A phylum 门 of animals that includes insects 昆虫, arachnids, and crustaceans.	42614
 42615	动物界	動物界	dòngwùjiè	Animalia	proper noun	界	Kingdom	现代汉语	Modern Chinese	\N	\N	\N	\N	The animal kingdom (Mathews 1931 '動物界', p. 86; Wikipedia '動物')	42615
-42616	眵	\N	chī	eyes diseased and dim	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '眵')	42616
+42616	眵	\N	chī	eyes diseased and dim	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '眵', p. 144; Unihan '眵')	42616
 42617	扫瞄	掃瞄	sǎomiáo	to scan	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	\N	42617
 42618	龟茲国	龜茲國	guīcí guó	Kezil; Kizil; Kuqa; Kucha	proper noun	王国	Kingdom	历史	History	中国	China	\N	\N	An ancient kingdom in the Western Regions, present day name is 库车 Kucha (FGDB '龜茲')	42618
 42619	丘茲	\N	qiūcí	Kezil; Kizil; Kuqa; Kucha	proper noun	王国	Kingdom	历史	History	中国	China	\N	\N	An ancient kingdom in the Western Regions, present day name is 库车 Kucha (FGDB '龜茲')	42619
@@ -48957,7 +48957,7 @@
 48957	爙	\N	rǎng	\N	\N	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '爙')	48957
 48958	欿	\N	kǎn	discontented	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '欿')	48958
 48959	楾	\N	quán	\N	\N	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '楾')	48959
-48960	傺	\N	chì	to hinder; to detain	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '傺')	48960
+48960	傺	\N	chì	to hinder; to detain	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '傺'; Guoyu '傺' v 1; Mathews 1931 '傺', p. 144; Unihan '傺')	48960
 48961	仜	\N	hóng	\N	\N	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '仜')	48961
 48962	睉	\N	cuó	\N	\N	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '睉')	48962
 48963	哣	\N	pǒu	sick; unwell	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	Cantonese (Unihan '哣')	48963
@@ -62209,7 +62209,7 @@
 62209	形	\N	xíng	an entity	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(XHZD '形' 2, p. 836)	3879
 62210	形	\N	xíng	formal	adjective	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Kroll 2015 '形' 1b, p. 509)	3879
 62211	形	\N	xíng	punishment	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	As a variant of 刑 (Kroll 2015 '形' 5, p. 509)	3879
-62212	鉴	鑒	jiàn	to inspect	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(XHZD '鉴' 3, p. 333)	8043
+62212	鉴	鑒	jiàn	to inspect; to investigate	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 审察 (Guoyu '鑒' v 2; XHZD '鉴' 3, p. 333)	8043
 62213	鑑	\N	jiàn	to radiate light	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Kroll 2015 '鑑' 2b, p. 200)	17131
 62214	所罗门圣殿	所羅門聖殿	suǒluómén shèngdiàn	Solomon's Temple; First Temple	proper noun	\N	\N	历史	History	\N	\N	\N	\N	(Wikipedia '所罗门圣殿')	62214
 62215	鉴定人	鑒定人	jiàndìngrén	expert	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Mathews 1931 '鑒定人', p. 116)	62215
@@ -69822,7 +69822,7 @@
 69822	余力	餘力	yúlì	energy left over	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '餘力')	69822
 69823	孤子	\N	gūzǐ	orphan; fatherless son	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '孤子')	69823
 69824	薮泽	藪澤	sǒu zé	lakes and ponds	set phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '藪澤')	69824
-69825	侈靡	\N	chǐmǐ	extravagant; decadent	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '侈靡'; CC-CEDICT '侈靡')	69825
+69825	侈靡	\N	chǐmǐ	extravagant; decadent	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '侈靡'; Guoyu '侈靡'; Mathews 1931 '侈靡', p. 144)	69825
 69826	束修	\N	shù xiū	payment for a private tutor	set phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	See 束脩 (CC-CEDICT '束修')	69826
 69827	大凡	\N	dàfán	generally; in general	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '大凡')	69827
 69828	师古	師古	shīgǔ	following the ways of old; in imitation of ancient style	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '師古')	69828
@@ -117641,7 +117641,7 @@
 117641	来苏糖	來蘇糖	láisūtáng	lyxose	noun	\N	\N	现代汉语	Modern Chinese	化学	Chemistry	\N	\N	Type of sugar (CC-CEDICT '來蘇糖')	117641
 117642	来电显示	來電顯示	láidiàn xiǎnshì	caller ID	set phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '來電顯示')	117642
 117643	来项	來項	láixiàng	income	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '來項')	117643
-117644	侈谈	侈談	chǐtán	to prate	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '侈談')	117644
+117644	侈谈	侈談	chǐ tán	to prate; to exaggerate	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '侈談'; Guoyu '侈談'; Mathews 1931 '侈談', p. 144)	117644
 117645	例外字	\N	lìwàizì	exception(s)	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '例外字')	117645
 117646	例会	例會	lìhuì	regular meeting	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '例會')	117646
 117647	侍应生	侍應生	shìyīngshēng	waiter; waitress	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '侍應生')	117647
@@ -169688,3 +169688,12 @@
 169688	侈	\N	chǐ	exaggerated	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '侈'; Guoyu '侈' adj 2; Kroll 2015 '侈' 2, p. 51; Mathews 1931 '侈', p. 144)	15989
 169689	侈	\N	chǐ	big	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 大 (Guoyu '侈' adj 3)	15989
 169690	侈	\N	chǐ	luxurious; extravagant	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 放肆 (CC-CEDICT '侈'; Guoyu '侈' adj 4; Kroll 2015 '侈' 1, p. 51; Mathews 1931 '侈', p. 144; Unihan '侈')	15989
+169691	穷神知化	窮神知化	qióng shén zhī huà	to fathom the subtle and understand transformations	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	Line from the 易經．繫辭下 Xi Ci Part 2 in the Yijing (Guoyu '窮神知化')	169691
+169692	侈用	\N	chǐ yòng	extravagant expenditure	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '侈用', p. 144)	169692
+169693	穷神观化	窮神觀化	qióng shén guān huà	to fathom the subtle and observe transformations	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	See 穷神知化 (Guoyu '窮神觀化')	169693
+169694	侈论	侈論	chǐ lùn	to exaggerate	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '侈論'; Mathews 1931 '侈論', p. 144)	169694
+169695	鉴	鑒	jiàn	knowledge and experience	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '鑒' n 2)	8043
+169696	鉴	鑒	jiàn	use of other people's experience	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 借镜 (Guoyu '鑒' n 3)	8043
+169697	鉴	鑒	jiàn	to illuminate	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 照 (Guoyu '鑒' v 1)	8043
+169698	鉴	鑒	jiàn	to see and believe	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 看信 (Guoyu '鑒' v 3)	8043
+169699	不啻	\N	bù chì	just as; no less than; like; as good as; tantamount to	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '不啻'; Guoyu '不啻' 2; Mathews 1931 '不啻', p. 144)	32218
