@@ -6395,7 +6395,7 @@
 6395	心性	\N	xīnxìng	one's nature; temperament	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '心性')	6395
 6396	大道	\N	dàdào	main street	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '大道'; Guoyu '大道' 1)	6396
 6397	沌	\N	dùn	confused	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	dun4.mp3	(Unihan '沌')	6397
-6398	混沌	\N	hùndùn	primal chaos; formless mass before creation	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Guoyu '混沌'; Sharf 2005, p. 1911)	6398
+6398	混沌	\N	hùndùn	primal chaos; formless mass before creation	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '混沌'; Guoyu '混沌' 1)	6398
 6399	神话	神話	shénhuà	fairy tale; mythology; myth	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '神話'; Guoyu '神話' 1)	6399
 6400	天地	\N	tiān dì	heaven and earth; the world	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CCD '天地' 1; FE '天地' 1)	6400
 6401	茫	\N	máng	vast; boundless; widespread	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '茫')	6401
@@ -6821,8 +6821,8 @@
 6821	彑	\N	jì	Kangxi radical 58	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	ji4.mp3	(ABC back cover; GHC p. 7)	6821
 6822	彐	\N	jì	Kangxi radical 58	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	ji4.mp3	Snout, alternate form for 彑 (ABC back cover; GHC p. 7; Mathews 1931 '彐', p. 59; Unihan '彐')	6822
 6823	彡	\N	shān	Kangxi radical 59	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	shan1.mp3	Hair (ABC back cover; GHC p. 7)	6823
-6824	彳	\N	chì	to step with left foot	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	chi4.mp3	(Unihan '彳')	6824
-6825	彳	\N	chì	Kangxi radical 60	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	chi4.mp3	(ABC back cover; GHC p. 7; Unihan '彳')	6824
+6824	彳	\N	chì	to step with left foot	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	chi4.mp3	(Mathews 1931 '彳', p. 144; Unihan '彳')	6824
+6825	彳	\N	chì	Kangxi radical 60	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	chi4.mp3	(ABC back cover; GHC p. 7; Mathews 1931 '彳', p. 144; Unihan '彳')	6824
 6826	心	\N	xīn	Kangxi radical 61	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	xin1.mp3	(ABC back cover; GHC p. 7)	1849
 6827	忄	\N	xīn	Kangxi radical 61	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	xin1.mp3	Alternate form for 心 (ABC back cover; GHC p. 7)	6827
 6828	戈	\N	gē	halberd	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	ge1.mp3	(Guoyu '戈' n 1; Unihan '戈')	6828
@@ -7009,8 +7009,8 @@
 7009	豆	\N	dòu	Kangxi radical 151	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	\N	Bean (ABC back cover; GHC p. 7; Guoyu '豆' n 4)	6575
 7010	豕	\N	shǐ	hog; swine	noun	动物	Animal	文言文	Literary Chinese	\N	\N	\N	shi3.mp3	(CC-CEDICT '豕'; Unihan '豕')	7010
 7011	豕	\N	shǐ	Kangxi radical 152	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	shi3.mp3	Hog (ABC back cover; GHC p. 7; Unihan '豕')	7010
-7012	豸	\N	zhì	a mythical animal	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	zhi4.mp3	(Unihan '豸')	7012
-7013	豸	\N	zhì	Kangxi radical 153	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	zhi4.mp3	A mythical animal (ABC back cover; GHC p. 7; Unihan '豸')	7012
+7012	豸	\N	zhì	a mythical animal	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	zhi4.mp3	See 獬豸 (CC-CEDICT '豸'; Guoyu '豸' 2; Kroll 2015 '豸' 1, p. 210; Mathews 1931 '豸', p. 144; Unihan '豸')	7012
+7013	豸	\N	zhì	Kangxi radical 153	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	zhi4.mp3	(ABC back cover; CC-CEDICT '豸'; GHC p. 7; Guoyu '豸' 4; Mathews 1931 '豸', p. 144; Unihan '豸')	7012
 7014	贝	貝	bèi	Kangxi radical 154	noun	\N	\N	现代汉语	Modern Chinese	部首	Radicals	\N	bei4.mp3	Shell (ABC back cover; GHC p. 7; Guoyu '貝' n 6)	4664
 7015	赤	\N	chì	red; scarlet	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	chi4.mp3	(CC-CEDICT '赤'; Guoyu '赤' adj 1; Kroll 2015 '赤' 1, p. 53; Unihan '赤')	7015
 7016	赤	\N	chì	bare; naked	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	chi4.mp3	(CC-CEDICT '赤'; Guoyu '赤' adj 3; Kroll 2015 '赤' 2, p. 53; Unihan '赤')	7015
@@ -8136,7 +8136,7 @@
 8136	膀	\N	bǎng	wing	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Guoyu '膀' bǎng n 2; Unihan '膀')	8135
 8137	膀	\N	bàng	to flirt	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	In the sense of 弔膀子 (Guoyu '膀' bàng v)	8135
 8138	膀	\N	páng	bladder	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	In the sense of 膀胱 (Guoyu '膀' páng n)	8135
-8139	翅膀	\N	chìbǎng	a bird wing	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	chi4bang3.mp3	(CC-CEDICT '翅膀'; Guoyu '翅膀')	8139
+8139	翅膀	\N	chìbǎng	a bird wing	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	chi4bang3.mp3	(CC-CEDICT '翅膀'; Guoyu '翅膀'; Mathews 1931 '翅膀', p. 144)	8139
 8140	全民	\N	quánmín	entire population	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	quan2min2.mp3	(CC-CEDICT '全民'; Guoyu '全民')	8140
 8141	健身	\N	jiànshēn	physical exercise	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	jian4shen1.mp3	(CC-CEDICT '健身'; Guoyu '健身')	8141
 8142	光彩	\N	guāngcǎi	luster; splendor; radiance; brilliance	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	guang1cai3.mp3	In the sense of 色彩 (CC-CEDICT '光彩'; Guoyu '光彩' 1)	8142
@@ -9549,8 +9549,8 @@
 9549	进位法	進位法	jìnwèifǎ	system of writing numbers to a base	noun	\N	\N	现代汉语	Modern Chinese	数学	Mathematics	\N	\N	Such as decimal or binary (CC-CEDICT '進位法')	9549
 9550	长度	長度	chángdù	length	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(ABC 'chángdù' 长度 n, p. 92; CC-CEDICT '長度'; Guoyu '長度' 2; Mathews 1931 '長度', p. 23; NCCED '长度', p. 174)	9550
 9551	厘	釐	lí	unit of length equal to 1/3 mm	measure word	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	li2.mp3	There are 10 厘 in one 分 in the Chinese Market System of Weights and Measures (CC-CEDICT '釐'; Guoyu '釐' n 1; Kroll 2015 '釐' 3, p. 260; Unihan '釐'; XHZD '厘' 2, p. 427)	9545
-9552	尺	\N	chǐ	chi; a Chinese foot; a foot	measure word	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	A unit of length equal to one third of a meter; there are 10 寸 in one 尺 in the Chinese Market System of Weights and Measures (Guoyu '尺' n 1; Kroll 2015 '尺' 1, p. 52; Unihan '尺'; XHZD '尺' 1, p. 90)	9552
-9553	尺	\N	chǐ	a ruler; a tape-measure	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Guoyu '尺' n 2; XHZD '尺' 2, p. 90)	9552
+9552	尺	\N	chǐ	chi; a Chinese foot; a foot	measure word	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	A unit of length equal to one third of a meter; there are 10 寸 in one 尺 in the Chinese Market System of Weights and Measures (Guoyu '尺' n 1; Kroll 2015 '尺' 1, p. 52; Mathews 1931 '尺', p. 144; Unihan '尺'; XHZD '尺' 1, p. 90)	9552
+9553	尺	\N	chǐ	a ruler; a tape-measure	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Guoyu '尺' n 2; Mathews 1931 '尺', p. 144; XHZD '尺' 2, p. 90)	9552
 9554	尺	\N	chǐ	small	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 微小 (Guoyu '尺' adj; Kroll 2015 '尺' 2, p. 52)	9552
 9555	尺	\N	chǐ	a drawing tool	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(XHZD '尺' 3, p. 90)	9552
 9556	丈	\N	zhàng	zhang	measure word	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	zhang4.mp3	A unit of length; there are 10 尺 in one 丈 in the Chinese Market System of Weights and Measures (ABC 'zhàng' 丈 m, p. 1237; Guoyu '丈' n 1; Kroll 2015 '丈' 1, p. 593; Mathews 1931 '丈', p. 21; NCCED '丈' 1, p. 2057; Unihan '丈')	9556
@@ -34312,7 +34312,7 @@
 34312	栗	\N	lì	a chestnut	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	li4.mp3	(Guoyu '栗' n 1; Unihan '栗')	487
 34313	豉	\N	chǐ	salted fermented beans	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	\N	34313
 34314	痊	\N	quán	to recover from illness; to be healed	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '痊'; Guoyu '痊' v; Unihan '痊')	34314
-34315	廌	\N	zhì	a unicorn	noun	奇幻生物	Mythical Creature	文言文	Literary Chinese	\N	\N	\N	\N	\N	34315
+34315	廌	\N	zhì	a unicorn	noun	奇幻生物	Mythical Creature	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '廌', p. 144; Unihan '廌')	34315
 34316	湑	\N	xǔ	abundant; bright	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	\N	34316
 34317	湑	\N	xǔ	to strain spirits	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	\N	34316
 34318	牓	\N	bǎng	a notice or announcement; a list of names	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	Archaic variant of 榜.	34318
@@ -79374,7 +79374,7 @@
 79374	性急	\N	xìngjí	impatient	adjective	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '性急')	79374
 79375	传颂	傳頌	chuánsòng	to eulogize; to pass on praise	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '傳頌')	79375
 79376	凭恃	憑恃	píngshì	to depend on; to rely on	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '憑恃')	79376
-79377	鱼翅	魚翅	yúchì	shark fin	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '魚翅')	79377
+79377	鱼翅	魚翅	yú chì	shark fin	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '魚翅'; Mathews 1931 '魚翅', p. 144)	79377
 79378	白话诗	白話詩	báihuà shī	free verse in the vernacular	noun	\N	\N	文学	Literature	\N	\N	\N	\N	(CC-CEDICT '白話詩')	79378
 79379	拉票	\N	lāpiào	to campaign for votes; to ask voters for support	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '拉票')	79379
 79380	争抢	爭搶	zhēngqiǎng	to fight over; to scramble for	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '爭搶')	79380
@@ -87288,8 +87288,8 @@
 87288	瘴疠	瘴癘	zhànglì	tropical disease attributed to miasma; malaria	noun	\N	\N	现代汉语	Modern Chinese	医学	Medicine	\N	\N	(CC-CEDICT '瘴癘'; Guoyu '瘴癘'; Mathews 1931 '瘴癘', p. 19)	87288
 87289	做生活	\N	zuòshēnghuó	to work; to do manual labor	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '做生活')	87289
 87290	白蚁	白蟻	báiyǐ	termite; white ant	noun	昆虫	Insect	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '白蟻')	87290
-87291	彳亍	\N	chìchù	to walk slowly	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '彳亍')	87291
-87292	疾速	\N	jísù	very fast; rapid	adjective	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '疾速'; Guoyu '疾速'; Mathews 1931 '疾速', p. 65)	87292
+87291	彳亍	\N	chìchù	to step with the left and right foot alternately; to walk slowly	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '彳亍'; Guoyu '彳亍'; Mathews 1931 '彳亍', p. 144)	87291
+87292	疾速	\N	jí sù	very fast; rapid	adjective	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '疾速'; Guoyu '疾速'; Mathews 1931 '疾速', p. 65)	87292
 87293	殿军	殿軍	diànjūn	runner-up	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '殿軍')	87293
 87294	马群	馬群	mǎqún	herd of horses	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '馬群')	87294
 87295	陀螺	\N	tuóluó	spinning top; gyroscope	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '陀螺')	87295
@@ -113594,7 +113594,7 @@
 113594	长公主	長公主	zhǎnggōngzhǔ	a sister of the emperor or a prince	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '長公主'; Mathews 1931 '長公主', p. 24)	113594
 113595	臼	\N	jiù	bone joint socket	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '臼')	6971
 113596	长劲	長勁	zhǎng jìn	to grow in strength	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '長勁', p. 24)	113596
-113597	豸	\N	zhì	a legless insect	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '豸')	7012
+113597	豸	\N	zhì	a legless insect; a kind of worm	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '豸'; Guoyu '豸' 1; Mathews 1931 '豸', p. 144; Unihan '豸')	7012
 113598	长君	長君	zhǎngjūn	respectful form of address to an older brother	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '長君' 1; Mathews 1931 '長君', p. 24)	113598
 113599	长君	長君	zhǎngjūn	an elder lord	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '長君' 2)	113598
 113600	卤	鹵	lǔ	saline soil	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '鹵'; Guoyu '鹵' n 1; Unihan '鹵')	7074
@@ -113895,7 +113895,7 @@
 113895	偏	\N	piān	to move to the side	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(ABC 'piān' 偏 v 3, p. 681)	2878
 113896	偏	\N	piān	stubornly	adverb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(ABC 'piān' 偏 adv 1, p. 681)	2878
 113897	翅	\N	chì	to flap wings	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Kroll 2015 '翅' 1a, p. 53)	8134
-113898	翅	\N	chì	only; merely	adverb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	As a variant of 啻 (Kroll 2015 '翅' 2, p. 53; XHZD '翅' 3, p. 91)	8134
+113898	翅	\N	chì	only; merely	adverb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	As a variant of 啻 (Kroll 2015 '翅' 2, p. 53; Mathews 1931 '翅', p. 144; XHZD '翅' 3, p. 91)	8134
 113899	啻	\N	chì	to be just like	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '啻')	32217
 113900	啻	\N	chì	to stop at	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Unihan '啻')	32217
 113901	盖	蓋	gài	a roof; thatched roofing	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Kroll 2015 '蓋' 1, p. 126)	6470
@@ -168756,7 +168756,7 @@
 168756	敻	\N	xiòng	to seek	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '敻' v)	34329
 168757	敻	\N	xiòng	Xiong	proper noun	姓氏	Surname	现代汉语	Modern Chinese	名字	Names	\N	\N	(CC-CEDICT '敻')	34329
 168758	直动的	直動的	zhí dòng de	to move directly	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Mathews 1931 '直動的', p. 131)	168758
-168759	弱丧	弱喪	ruò sàng	weak and lost	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '弱喪')	168759
+168759	弱丧	弱喪	ruò sàng	weak and lost	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	From a story in 莊子 Zhuang Zi, chapter 齊物論 Qi Wulun about a son who was lost at an early age (Guoyu '弱喪')	168759
 168760	本根	\N	běngēn	base; foundation	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 根基 (Guoyu '本根' 1)	168760
 168761	本根	\N	běngēn	origin	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 来历 (Guoyu '本根' 1)	168760
 168762	直北	\N	zhí běi	due north	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	Same as 正北 (Mathews 1931 '直北', p. 139)	168762
@@ -169701,3 +169701,23 @@
 169701	奚啻	\N	xī chì	why stop at	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '奚啻', p. 144)	169701
 169702	魏朝	\N	wèi cháo	Wei dynasty	proper noun	\N	\N	历史	History	中国	China	\N	\N	See 曹魏 (Wikipedia '曹魏')	169702
 169703	翅排	\N	chì pái	in a row	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '翅排', p. 144)	169703
+169704	张天锡	張天錫	zhāng tiānxī	Zhang Tianxi	proper noun	人	Person	佛教	Buddhism	中国	China	\N	\N	Ruled 363–376 C.E.; the last ruler of the Chinese state Former Liang (Wikipedia '张天锡 (前凉)')	169704
+169705	翅果	\N	chì guǒ	a kind of dried fruit	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Guoyu '翅果'; Mathews 1931 '翅果', p. 144; Wikipedia '翅果')	169705
+169706	增压泵	增壓泵	zēngyā bèng	booster pump	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Wikipedia '增压泵')	169706
+169707	翅翼	\N	chìyì	wing	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	See 翅膀 (Mathews 1931 '翅翼', p. 144)	169707
+169708	混沌	\N	hùndùn	fused to form a single entity	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '混沌' 2)	6398
+169709	翅膀刷刷	\N	chìbǎng shuāshuā	flapping of wings	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Mathews 1931 '翅膀刷刷', p. 144)	169709
+169710	混沌	\N	hùndùn	muddled	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '混沌' 3)	6398
+169711	振翅	\N	zhèn chì	unfold the wings	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '振翅', p. 144)	169711
+169712	浑沌	渾沌	húndùn	primal chaos; formless mass before creation	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	See 混沌 (Guoyu '渾沌')	169712
+169713	奚翅色重	\N	xī chì sè zhòng	why only say that gratifying lust is important?	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	From 孟子 Mencius, 告子下 Gaozi II (Mathews 1931 '奚翅色重', p. 144)	169713
+169714	穷理尽性	窮理盡性	qióng lǐ jìn xìng	to investigate the underlying logic of things and their true nature	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	From the Yijing (Guoyu '窮理盡性')	169714
+169715	奚翅食重	\N	xī chì shí zhòng	why only say that eating is important?	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '奚翅食重', p. 144)	169715
+169716	儒墨	\N	rú mò	Confucianism and Mohism	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Baike '儒墨')	169716
+169717	豸	\N	zhì	means; method	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 办法 (Guoyu '豸' 3)	7012
+169718	豸	\N	zhì	to decide; to determin	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Kroll 2015 '豸' 2a, p. 610)	7012
+169719	大宝	大寶	dà bǎo	a precious jewel	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '大寶' 1)	169719
+169720	大宝	大寶	dà bǎo	the throne	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '大寶'; Guoyu '大寶' 2)	169719
+169721	大宝	大寶	dà bǎo	Taihō	proper noun	年号	Era name	历史	History	日本	Japan	\N	\N	701-704; Japanese era name (CC-CEDICT '大寶'; Guoyu '大寶' 3; Wikipedia '大宝 (日本)')	169719
+169722	尺五	\N	chǐwǔ	one foot and five inches	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '尺五'; Mathews 1931 '尺五', p. 144)	169722
+169723	尺五	\N	chǐwǔ	very near	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '尺五'; Mathews 1931 '尺五', p. 144)	169722
