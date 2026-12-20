@@ -11679,8 +11679,8 @@
 11679	吃亏	吃虧	chīkuī	to suffer losses; to come to grief; to lose out	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '吃虧'; Guoyu '吃虧' 1)	11679
 11680	吃力	\N	chīlì	strenuous	adjective	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '吃力'; Guoyu '吃力')	11680
 11681	持久	\N	chíjiǔ	enduring; lasting	adjective	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '持久'; Guoyu '持久')	11681
-11682	尺寸	\N	chǐcun	size; dimension; length	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '尺寸'; Guoyu '尺寸' chǐcun 1)	11682
-11683	尺寸	\N	chǐcùn	a law	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '尺寸' chǐcùn 1)	11682
+11682	尺寸	\N	chǐcun	size; dimension; length	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '尺寸'; Guoyu '尺寸' chǐcun 1; Mathews 1931 '尺寸', p. 144)	11682
+11683	尺寸	\N	chǐcùn	a law; etiquette	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '尺寸' chǐcùn 1; Mathews 1931 '尺寸', p. 144)	11682
 11684	分寸	\N	fēncùn	appropriate behavior	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '分寸'; Guoyu '分寸' 2)	11684
 11685	赤道	\N	chìdào	equator	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	of the earth or astronomical body	11685
 11686	冲击	衝擊	chōngjī	to pound; to lash	verb	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(ABC 'chōngjī' 衝擊 v 1)	8753
@@ -169719,5 +169719,16 @@
 169719	大宝	大寶	dà bǎo	a precious jewel	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '大寶' 1)	169719
 169720	大宝	大寶	dà bǎo	the throne	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(CC-CEDICT '大寶'; Guoyu '大寶' 2)	169719
 169721	大宝	大寶	dà bǎo	Taihō	proper noun	年号	Era name	历史	History	日本	Japan	\N	\N	701-704; Japanese era name (CC-CEDICT '大寶'; Guoyu '大寶' 3; Wikipedia '大宝 (日本)')	169719
-169722	尺五	\N	chǐwǔ	one foot and five inches	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '尺五'; Mathews 1931 '尺五', p. 144)	169722
-169723	尺五	\N	chǐwǔ	very near	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '尺五'; Mathews 1931 '尺五', p. 144)	169722
+169722	尺五	\N	chǐ wǔ	one foot and five inches	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '尺五'; Mathews 1931 '尺五', p. 144)	169722
+169723	尺五	\N	chǐ wǔ	very near	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '尺五'; Mathews 1931 '尺五', p. 144)	169722
+169724	已还	已還	yǐ huán	already returned	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '已還' 1)	169724
+169725	已还	已還	yǐ huán	since	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '已還' 2)	169724
+169726	去天尺五	\N	qùtiānchǐwǔ	very near to heaven	set phrase	\N	\N	成语	Idiom	\N	\N	\N	\N	(Guoyu '去天尺五'; Mathews 1931 '去天尺五', p. 144)	169726
+169727	荆州石	荊州石	jīngzhōu shí	Jingzhou stone	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	Known for its turquoise color, it is produced in the Jingzhou region of Hubei Province (Baike '荆州石')	169727
+169728	尺兵	\N	chǐ bīng	hardly any weapons	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '尺兵', p. 144)	169728
+169729	荆石	荊石	jīngzhōu shí	Jingzhou stone	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	See 荆州石 (Baike '荆州石')	169729
+169730	尺地	\N	chǐ dì	a very small plot of land	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '尺地', p. 144)	169730
+169731	尺土	\N	chǐ tǔ	a very small plot of land	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '尺土', p. 144)	169731
+169732	寸土尺地	\N	cùn tǔ chǐ dì	a very, very small plot of land; insufficient	set phrase	\N	\N	成语	Idiom	\N	\N	\N	\N	(Guoyu '寸土尺地')	169732
+169733	骊龙	驪龍	lí lóng	a black dragon	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Baike '骊龙')	169733
+169734	尺寸不合	\N	chǐ cun bù hé	measurements do not agree	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Mathews 1931 '尺寸不合', p. 144)	169734
