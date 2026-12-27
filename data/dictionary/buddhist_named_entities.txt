@@ -830,7 +830,7 @@
 7000830	维祇难	維祇難	wéi qínán	Vighna; Wei Qinian	proper noun	法师	Monastic	佛教	Buddhism	印度	India	\N	\N	Indian monk that travelled to China circa 224, translated the Dharmapada 《法句經》to Chinese (FGDB '維祇難'; Nattier 2008, p. 113; KDC 'K 1021'; T 210)	7000830
 7000831	帛远	帛遠	bó yuǎn	Bo Yuan	proper noun	法师	Monastic	佛教	Buddhism	印度	India	\N	\N	Indian monk that stayed in China during the Wei and Jin dynasties (BSAD '帛遠', ID A000305; FGDB '帛遠'; Huijiao and Yang 2022, pp. 31-35; Wikipedia '帛遠')	7000831
 7000832	帛尸梨密	\N	bóshīlímì	 Śrīmitra	proper noun	法师	Monastic	佛教	Buddhism	\N	\N	\N	\N	See 帛尸棃密多羅 (FGDB '帛尸棃密多羅')	7000832
-7000833	帛尸梨密多罗	帛尸棃密多羅	bóshīlímìduōluó	 Śrīmitra	proper noun	法师	Monastic	佛教	Buddhism	\N	\N	\N	\N	Buddhist monastic who translated texts in the Tang included in the Chinese Buddhist canon (FGDB '帛尸棃密多羅'; Sharf 2005, p. 272； KDC 174; T 1331)	7000833
+7000833	帛尸梨密多罗	帛尸棃密多羅	bóshīlímìduōluó	 Śrīmitra	proper noun	法师	Monastic	佛教	Buddhism	\N	\N	\N	\N	Buddhist monastic who translated texts in the Tang included in the Chinese Buddhist canon (BSAD '帛尸梨密多羅', A000619; FGDB '帛尸棃密多羅'; Sharf 2005, p. 272； KDC 174; T 1331)	7000833
 7000834	僧伽跋澄	\N	sēngjiābáchéng	  Saṃghabhūti	proper noun	法师	Monastic	佛教	Buddhism	印度	India	\N	\N	Indian monk that stayed in China during the Eastern Jin dynasty 317-420, translated Sengjia Luocha Suo Ji Jing 僧伽羅剎所集經 (BSAD '僧伽跋澄'; FGDB '僧伽跋澄'; T 194; KDC 'K 985').	7000834
 7000835	支昙籥	支曇籥	zhī tányuè	 Zhi Tanyue	proper noun	法师	Monastic	佛教	Buddhism	中国	China	\N	\N	A Tokharian monk who lived in Nanjing during the Jin dynasty, mentioned in Biographies of Eminent Monks, Scroll 13 (FGDB '支曇籥'; Haar 2023, p. 188)	7000835
 7000836	恒景	\N	héng jǐng	Master Heng Jing	proper noun	法师	Monastic	佛教	Buddhism	中国	China	\N	\N	634-712; Tang dynasty monk (DDB '恒景')	7000836
@@ -8694,7 +8694,7 @@
 7008694	阇婆国	闍婆國	shépó guó	Java	proper noun	地名	Place Name	佛教	Buddhism	\N	\N	\N	\N	Historic name for the Indonesian island of Java (FGDB '求那跋摩')	7008694
 7008695	阇婆	闍婆	shépó	Java	proper noun	地名	Place Name	佛教	Buddhism	\N	\N	\N	\N	See 闍婆國 (FGDB '求那跋摩')	7008694
 7008696	增一	\N	zēng yī	ekottara; increasing by one	phrase	\N	\N	佛教	Buddhism	\N	\N	\N	\N	See 增一阿含經 (T 125)	7008696
-7008697	沮渠安阳侯	沮渠安陽侯	jǔqú ānyáng hóu	Juqu Marquis of Anyang	proper noun	人	Person	佛教	Buddhism	中国	China	\N	\N	See 沮渠京聲 (BSAD '沮渠京聲')	7008697
+7008697	帛尸梨密多罗	帛尸梨密多羅	bóshīlímìduōluó	Śrīmitra	proper noun	法师	Monastic	佛教	Buddhism	中国	China	\N	\N	See 帛尸棃密多羅 (BSAD '帛尸梨密多羅', A000619)	7008697
 7008698	瞿摩帝大寺	\N	jùmódì dà sì	Great Monastery of Gumati	proper noun	寺院	Temple	佛教	Buddhism	\N	\N	\N	\N	See 瞿摩帝 (BSPAD '瞿摩帝大寺')	7008698
 7008699	衢摩帝大寺	\N	qúmódì dà sì	Great Monastery of Gumati	proper noun	寺院	Temple	佛教	Buddhism	\N	\N	\N	\N	See 瞿摩帝 (BSPAD '瞿摩帝大寺')	7008699
 7008700	佛陀斯那	\N	fótuósīnà	Buddhasena	proper noun	法师	Monastic	佛教	Buddhism	\N	\N	\N	\N	See 佛大先 (BSAD '佛陀斯那')	7008700
@@ -9102,3 +9102,6 @@
 7009102	发思巴	發思巴	fāsībā	Drogön Chögyal Phagpa	proper noun	人	Person	佛教	Buddhism	\N	\N	\N	\N	See 八思巴 (SH '發思巴', p. 36)	7009102
 7009103	拘夷国	拘夷國	jūyí guó	Kucha	proper noun	地名	Place Name	佛教	Buddhism	\N	\N	\N	\N	See 龜茲國 (BSPAD '龜茲國', PL000000047816)	7008831
 7009104	拘夷	\N	jūyí	Kucha	proper noun	地名	Place Name	佛教	Buddhism	\N	\N	\N	\N	See 龜茲國 (BSPAD '龜茲國', PL000000047816)	7009104
+7009105	达摩尸罗	達摩尸羅	dámóshīluó	Damoshiluo	proper noun	法师	Monastic	佛教	Buddhism	\N	\N	\N	\N	Name of a monastic mentioned in the Chu san zang ji ji (BSAD '達摩尸羅', ID：A014944)	7009105
+7009106	法首	\N	fǎshǒu	Damoshiluo	proper noun	法师	Monastic	佛教	Buddhism	\N	\N	\N	\N	See 達摩尸羅 (BSAD '達摩尸羅', ID：A014944)	7009106
+7009107	尸梨蜜	\N	shīlímì	Śrīmitra	proper noun	法师	Monastic	佛教	Buddhism	中国	China	\N	\N	See 帛尸棃密多羅 (BSAD '帛尸梨密多羅', A000619)	7009107

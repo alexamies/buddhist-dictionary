@@ -37262,7 +37262,7 @@
 37262	南阳	南陽	nányáng	Nanyang	proper noun	城市	City	地方	Places	中国	China	\N	\N	In Henan (Wikipedia '南阳市')	37262
 37263	黄龙国	黃龍國	huánglóng guó	State of Huanglong	proper noun	地名	Place Name	历史	History	中国	China	\N	\N	Another name for 北燕 (Wikipedia '北燕')	37263
 37264	嘉平	\N	jiāpíng	the twelfth month	proper noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '嘉平'; Mathews 1931 '嘉平月', p. 78)	37264
-37265	蒙逊	蒙遜	mēng xùn	Meng Sun	proper noun	人	Person	历史	History	中国	China	\N	\N	Lived 368-433, Xiongnu monarch of the Northern Liang Kingdom	37265
+37265	蒙逊	蒙遜	mēng xùn	Meng Sun	proper noun	人	Person	历史	History	中国	China	\N	\N	Lived 368-433, Xiongnu monarch of the Northern Liang Kingdom (Wikipedia '沮渠蒙遜')	37265
 37266	弘始	\N	hóngshǐ	Hongshi	proper noun	年号	Era name	历史	History	中国	China	\N	\N	399-416, era of Emperor Wen Huan, also known as Yao Xing, 文桓帝姚兴 of Later Qin (Wikipedia '弘始')	37266
 37267	姚兴	\N	yáo xīng	Yao Xing	proper noun	人	Person	历史	History	中国	China	\N	\N	Lived 366-416 C.E., ruled 394-416 C.E.; courtesy name 子略 Zilue, also known as Emperor Wen Huan 文桓帝 of Later Qin; Qiang ethnic origin (Wikipedia '姚兴')	37267
 37268	菩萨戒	菩薩戒	púsà jiè	the bodhisattva precepts	set phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(FGDB '菩薩戒'; Hsing Yun 2010)	37268
@@ -124861,7 +124861,7 @@
 124861	抗抗生素	\N	kàng kàng shēng sù	antibiotic resistance	set phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '抗抗生素')	124861
 124862	抗核加固	\N	kàng hé jiāgù	nuclear hardening	set phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '抗核加固')	124862
 124863	抗毒素	\N	kàngdúsù	antitoxins	noun	\N	\N	现代汉语	Modern Chinese	化学	Chemistry	\N	\N	(CC-CEDICT '抗毒素')	124863
-124864	抗氧化剂	抗氧化劑	kàng yǎnghuà jì	antioxidant	set phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '抗氧化劑')	124864
+124864	抗氧化剂	抗氧化劑	kàng yǎnghuà jì	antioxidant	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '抗氧化劑'; Wikipedia '抗氧化剂')	124864
 124865	抗水	\N	kàngshuǐ	waterproof; water resistant	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '抗水')	124865
 124866	抗涝	抗澇	kànglào	defenses against floods	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '抗澇')	124866
 124867	抗炎性	\N	kàngyánxìng	anti-inflammatory	noun	\N	\N	现代汉语	Modern Chinese	医学	Medicine	\N	\N	(CC-CEDICT '抗炎性')	124867
@@ -169799,4 +169799,12 @@
 169799	吃怕了	\N	chī pà le	to eat until scared to eat any more	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Mathews 1931 '吃怕了', p. 144)	169799
 169800	鍊石	鍊石	liàn shí	smelting stones	phrase	\N	\N	成语	Idiom	\N	\N	\N	\N	From a legend about the goddess 女娲 Nu Wa, see 鍊石补天 (Birrell 2001, p. 96)	169800
 169801	炼石	煉石	liàn shí	fashioning blocks of stones, for the repair of the heavens	set phrase	\N	\N	成语	Idiom	\N	\N	\N	\N	See 鍊石 (Birrell 2001, p. 96)	169801
-169802	吃用	\N	chīyòng	needs	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Mathews 1931 '吃用', p. 144)	169802
+169802	吃用	\N	chī yòng	needs	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Mathews 1931 '吃用', p. 144)	169802
+169803	鹖旦	鶡旦	hédàn	hedan	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	A bird that cries out through the night, longing for the dawn (Guoyu '鶡旦')	169803
+169804	吃尽了	吃盡了	chī jìn le	all eaten	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Mathews 1931 '吃盡了', p. 144)	169804
+169805	抗氧剂	抗氧劑	kàng yǎng jì	antioxidant	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	See 抗氧化剂 (Wikipedia '抗氧化剂')	169805
+169806	吃粮	吃糧	chī liáng	to eat rations; a soldier	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Guoyu '吃糧'; Mathews 1931 '吃糧', p. 144)	169806
+169807	孙晧	孫晧	sūn hào	Sun Hao	proper noun	人	Person	历史	History	中国	China	\N	\N	Lived 243-284 C.E., ruled 264-280 C.E. ; last emperor of the state of Eastern Wu (Wikipedia '孙晧')	169807
+169808	吃红粮	吃紅糧	chī hóng liáng	to be an executioner	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Mathews 1931 '吃紅糧', p. 144)	169808
+169809	道术	道術	dào shù	Taoist arts; magical arts	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Baike '道术')	169809
+169810	吃着	吃著	chī zhuó	food and clothing	phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Mathews 1931 '吃著', p. 144)	169810
